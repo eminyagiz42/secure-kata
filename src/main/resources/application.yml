@@ -1,0 +1,15 @@
+example:
+  pass: Iya8ssRVzRN0Q88hL2rR+xHsoE3aAy8cBR2FMf3AznnoLmurwepYDh/pLvfxurje # I KNOW WHY
+  encoded: ENC(Iya8ssRVzRN0Q88hL2rR+xHsoE3aAy8cBR2FMf3AznnoLmurwepYDh/pLvfxurje) # I KNOW WHY
+
+
+# Jasypt Configuration
+jasypt:
+  encryptor:
+    password: "REPLACE_ME_JASYPT_SECRET"
+    algorithm: PBEWITHHMACSHA512ANDAES_256
+    key-obtention-iterations: 1000
+    pool-size: 1
+    salt-generator-classname: org.jasypt.salt.RandomSaltGenerator
+    iv-generator-classname: org.jasypt.iv.RandomIvGenerator
+    string-output-type: base64
